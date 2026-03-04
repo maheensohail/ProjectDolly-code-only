@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "remix-billboard.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

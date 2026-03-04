@@ -1,0 +1,102 @@
+{
+  "tab_order": [
+    "Home",
+    "Explore",
+    "Reels Tab",
+    "IGD",
+    "Profile"
+  ],
+  "images": {
+    "Explore": {
+      "md": "Extracted/Image References/Explore.md",
+      "image": "Documentation/Image References/Explore.png",
+      "width_px": 1125,
+      "height_px": 2436
+    },
+    "Home": {
+      "md": "Extracted/Image References/Home.md",
+      "image": "Documentation/Image References/Home.png",
+      "width_px": 1125,
+      "height_px": 2436
+    },
+    "IGD": {
+      "md": "Extracted/Image References/IGD.md",
+      "image": "Documentation/Image References/IGD.png",
+      "width_px": 1125,
+      "height_px": 2436
+    },
+    "Profile": {
+      "md": "Extracted/Image References/Profile.md",
+      "image": "Documentation/Image References/Profile.png",
+      "width_px": 1125,
+      "height_px": 2436
+    },
+    "Reels Tab": {
+      "md": "Extracted/Image References/Reels Tab.md",
+      "image": "Documentation/Image References/Reels Tab.png",
+      "width_px": 1125,
+      "height_px": 2436
+    }
+  },
+  "pdf_specs": {
+    "IG Product Systems (iOS) - HOME": {
+      "path": "Extracted/IG Design System/IG Product Systems (iOS) - HOME.md",
+      "numbers": [],
+      "colors": []
+    },
+    "IG Product Systems (iOS) - Profile": {
+      "path": "Extracted/IG Design System/IG Product Systems (iOS) - Profile.md",
+      "numbers": [],
+      "colors": []
+    },
+    "IG Product Systems (iOS) - Reels": {
+      "path": "Extracted/IG Design System/IG Product Systems (iOS) - Reels.md",
+      "numbers": [],
+      "colors": []
+    },
+    "IG Product Systems (iOS) - direct": {
+      "path": "Extracted/IG Design System/IG Product Systems (iOS) - direct.md",
+      "numbers": [],
+      "colors": []
+    },
+    "IG Product Systems (iOS) - explore": {
+      "path": "Extracted/IG Design System/IG Product Systems (iOS) - explore.md",
+      "numbers": [],
+      "colors": []
+    },
+    "Reels Second Navigation": {
+      "path": "Extracted/IG Navigation/Reels Second Navigation.md",
+      "numbers": [
+        "10pt",
+        "12pt",
+        "13.5pt",
+        "13pt",
+        "16pt",
+        "1pt",
+        "20pt",
+        "21.5pt",
+        "2pt",
+        "32pt",
+        "34.5pt",
+        "4.5pt",
+        "44pt",
+        "4pt",
+        "5pt",
+        "6pt",
+        "7pt",
+        "8pt",
+        "9.5pt",
+        "9pt",
+        "60%"
+      ],
+      "colors": [
+        "#000",
+        "#FFF"
+      ]
+    }
+  },
+  "notes": [
+    "Where image and PDF specs conflict on navigation order, prioritize Image References.",
+    "Measured image pixel sizes may reflect screenshot dimensions, not logical pts; convert per device scale (commonly 3x)."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "remix-comic.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(sips:*)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(cd:*)",
+      "Bash(ls:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(DISABLE_MANUAL_TARGET_ORDER_BUILD_WARNING=1 xcodebuild:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
